@@ -1,0 +1,1 @@
+create_clock -period 10.000 -name nvdla_core_clk [get_ports nvdla_core_clk]
